@@ -4,6 +4,7 @@ Every tool featured in our shorts, newest first. Follow for one useful AI tool a
 
 | Date | Tool | What it does | Where |
 |---|---|---|---|
+| 2026-11-29 | [open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar) | Turn plain JSON into interactive 3D bot avatars with open-bot-avatar 🤖✨ | GitHub (free) |
 | 2026-11-28 | [openset-llm](https://github.com/opensetlabs/openset-llm) | openset-llm runs a 27B AI model on an 8 GB CPU with no GPU and an OpenAI API. Would you host your own AI locally? | GitHub (free) |
 | 2026-11-28 | [llama.cpp AMD Benchmark](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench) | The llama.cpp AMD Benchmark dashboard tracks local Qwen and Gemma performance across Radeon hardware before you download. Which local model  | Hugging Face |
 | 2026-11-28 | [SessionGraph](https://sessiongraph.ai/) | SessionGraph maps all your Claude Code, Cursor, and Gemini CLI sessions into one local searchable graph. Which AI coder do you use most? | website |
