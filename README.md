@@ -4,6 +4,7 @@ Every tool featured in our shorts, newest first. Follow for one useful AI tool a
 
 | Date | Tool | What it does | Where |
 |---|---|---|---|
+| 2026-11-29 | [MiniMax-H3](https://huggingface.co/spaces/wank3r/minimax-h3) | MiniMax-H3 generates AI video and synced audio 4x faster. Unquantized quality for free in your browser. What will you create first? | Hugging Face (free) |
 | 2026-11-29 | [Samsung AI Recompose](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) | Samsung AI Recompose turns flat photos into 3D renders so you can change camera angles after shooting. Would you use this? | app (free) |
 | 2026-11-29 | [Gemini Config Checker](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-) | Why your VPN fails Google Gemini and the open-source tool that tests real access. | GitHub (free) |
 | 2026-11-29 | [open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar) | Turn plain JSON into interactive 3D bot avatars with open-bot-avatar 🤖✨ | GitHub (free) |
@@ -13,7 +14,6 @@ Every tool featured in our shorts, newest first. Follow for one useful AI tool a
 | 2026-11-28 | [Create My Widget](https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini) | Create My Widget lets Pixel owners build custom Gemini home screen tiles in 20 seconds. What widget would you make first? | app |
 | 2026-11-27 | [Claude Ship](https://the-decoder.com/anthropics-claude-ship-lets-ai-agents-review-fix-and-approve-pull-requests-on-their-own/) | Anthropic's Claude Ship reviews, fixes, and merges PRs completely automatically. | app |
 | 2026-11-27 | [SAG-Wiki](https://github.com/Zleap-AI/SAG-Wiki) | Index 1 million characters in 200ms with SAG-Wiki. Free and open source knowledge base. Have you tried it yet? | GitHub (free) |
-| 2026-11-27 | [MiniMax-H3](https://huggingface.co/spaces/wank3r/minimax-h3) | MiniMax-H3 generates AI video and synced audio 4x faster. Unquantized quality for free in your browser. What will you create first? | Hugging Face (free) |
 | 2026-11-27 | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Connect your AI agent directly to Obsidian with obsidian-skills. No more copy-pasting notes! What would you ask your notes first? | GitHub (free) |
 | 2026-11-26 | [Voice Isolator](https://huggingface.co/spaces/mrfakename/voice-isolator) | Inworld Voice Isolator cleans background noise from your files or live mic for free. Better audio in one click?  | Hugging Face (free) |
 | 2026-11-26 | [OpenVINO](https://github.com/openvinotoolkit/openvino) | Run YOLOv11 and LLaVa on a basic laptop? 🤯 Intel’s OpenVINO just killed the need for a $2000 GPU. | GitHub (free) |
