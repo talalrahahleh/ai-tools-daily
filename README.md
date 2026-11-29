@@ -4,13 +4,13 @@ Every tool featured in our shorts, newest first. Follow for one useful AI tool a
 
 | Date | Tool | What it does | Where |
 |---|---|---|---|
+| 2026-11-29 | [SessionGraph](https://sessiongraph.ai/) | SessionGraph maps all your Claude Code, Cursor, and Gemini CLI sessions into one local searchable graph. Which AI coder do you use most? | website |
 | 2026-11-29 | [MiniMax-H3](https://huggingface.co/spaces/wank3r/minimax-h3) | MiniMax-H3 generates AI video and synced audio 4x faster. Unquantized quality for free in your browser. What will you create first? | Hugging Face (free) |
 | 2026-11-29 | [Samsung AI Recompose](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) | Samsung AI Recompose turns flat photos into 3D renders so you can change camera angles after shooting. Would you use this? | app (free) |
 | 2026-11-29 | [Gemini Config Checker](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-) | Why your VPN fails Google Gemini and the open-source tool that tests real access. | GitHub (free) |
 | 2026-11-29 | [open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar) | Turn plain JSON into interactive 3D bot avatars with open-bot-avatar 🤖✨ | GitHub (free) |
 | 2026-11-28 | [openset-llm](https://github.com/opensetlabs/openset-llm) | openset-llm runs a 27B AI model on an 8 GB CPU with no GPU and an OpenAI API. Would you host your own AI locally? | GitHub (free) |
 | 2026-11-28 | [llama.cpp AMD Benchmark](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench) | The llama.cpp AMD Benchmark dashboard tracks local Qwen and Gemma performance across Radeon hardware before you download. Which local model  | Hugging Face |
-| 2026-11-28 | [SessionGraph](https://sessiongraph.ai/) | SessionGraph maps all your Claude Code, Cursor, and Gemini CLI sessions into one local searchable graph. Which AI coder do you use most? | website |
 | 2026-11-28 | [Create My Widget](https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini) | Create My Widget lets Pixel owners build custom Gemini home screen tiles in 20 seconds. What widget would you make first? | app |
 | 2026-11-27 | [Claude Ship](https://the-decoder.com/anthropics-claude-ship-lets-ai-agents-review-fix-and-approve-pull-requests-on-their-own/) | Anthropic's Claude Ship reviews, fixes, and merges PRs completely automatically. | app |
 | 2026-11-27 | [SAG-Wiki](https://github.com/Zleap-AI/SAG-Wiki) | Index 1 million characters in 200ms with SAG-Wiki. Free and open source knowledge base. Have you tried it yet? | GitHub (free) |
