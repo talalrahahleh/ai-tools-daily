@@ -4,6 +4,7 @@ Every tool featured in our shorts, newest first. Follow for one useful AI tool a
 
 | Date | Tool | What it does | Where |
 |---|---|---|---|
+| 2026-11-29 | [Samsung AI Recompose](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) | Samsung AI Recompose turns flat photos into 3D renders so you can change camera angles after shooting. Would you use this? | app (free) |
 | 2026-11-29 | [Gemini Config Checker](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-) | Why your VPN fails Google Gemini and the open-source tool that tests real access. | GitHub (free) |
 | 2026-11-29 | [open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar) | Turn plain JSON into interactive 3D bot avatars with open-bot-avatar 🤖✨ | GitHub (free) |
 | 2026-11-28 | [openset-llm](https://github.com/opensetlabs/openset-llm) | openset-llm runs a 27B AI model on an 8 GB CPU with no GPU and an OpenAI API. Would you host your own AI locally? | GitHub (free) |
