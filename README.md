@@ -4,6 +4,7 @@ Every tool featured in our shorts, newest first. Follow for one useful AI tool a
 
 | Date | Tool | What it does | Where |
 |---|---|---|---|
+| 2026-11-30 | [Kandinsky ImageSR 2.0](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo) | Upscale your blurry photos 4x instantly with Kandinsky ImageSR 2.0. Have you tried this AI enhancer yet? | Hugging Face (free) |
 | 2026-11-30 | [openfill](https://github.com/beckettharriman/openfill) | Add free local AI generative fill to GIMP 3 with OpenFill. Would you cancel your subscription? | GitHub (free) |
 | 2026-11-30 | [Gemini Config Checker](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-) | Why your VPN fails Google Gemini and the open-source tool that tests real access. | GitHub (free) |
 | 2026-11-29 | [SessionGraph](https://sessiongraph.ai/) | SessionGraph maps all your Claude Code, Cursor, and Gemini CLI sessions into one local searchable graph. Which AI coder do you use most? | website |
