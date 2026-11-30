@@ -4,6 +4,7 @@ Every tool featured in our shorts, newest first. Follow for one useful AI tool a
 
 | Date | Tool | What it does | Where |
 |---|---|---|---|
+| 2026-12-01 | [Granite Docling V2 Playground](https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground) | Granite Docling V2 converts PDFs to clean Markdown in seconds. Ready to stop manually typing data from messy scans? | Hugging Face (free) |
 | 2026-11-30 | [Qwen-Image-Edit-2511-LoRAs-Fast](https://huggingface.co/spaces/kulkas2pintu/QWEN_EDIT_IMAGE) | Copy any body pose while locking your face with this free AI tool. Want the link? | Hugging Face (free) |
 | 2026-11-30 | [Kandinsky ImageSR 2.0](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo) | Upscale your blurry photos 4x instantly with Kandinsky ImageSR 2.0. Have you tried this AI enhancer yet? | Hugging Face (free) |
 | 2026-11-30 | [openfill](https://github.com/beckettharriman/openfill) | Add free local AI generative fill to GIMP 3 with OpenFill. Would you cancel your subscription? | GitHub (free) |
