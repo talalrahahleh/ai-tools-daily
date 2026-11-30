@@ -4,6 +4,7 @@ Every tool featured in our shorts, newest first. Follow for one useful AI tool a
 
 | Date | Tool | What it does | Where |
 |---|---|---|---|
+| 2026-11-30 | [openfill](https://github.com/beckettharriman/openfill) | Add free local AI generative fill to GIMP 3 with OpenFill. Would you cancel your subscription? | GitHub (free) |
 | 2026-11-30 | [Gemini Config Checker](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-) | Why your VPN fails Google Gemini and the open-source tool that tests real access. | GitHub (free) |
 | 2026-11-29 | [SessionGraph](https://sessiongraph.ai/) | SessionGraph maps all your Claude Code, Cursor, and Gemini CLI sessions into one local searchable graph. Which AI coder do you use most? | website |
 | 2026-11-29 | [MiniMax-H3](https://huggingface.co/spaces/wank3r/minimax-h3) | MiniMax-H3 generates AI video and synced audio 4x faster. Unquantized quality for free in your browser. What will you create first? | Hugging Face (free) |
