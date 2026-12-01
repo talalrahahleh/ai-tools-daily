@@ -4,6 +4,7 @@ Every tool featured in our shorts, newest first. Follow for one useful AI tool a
 
 | Date | Tool | What it does | Where |
 |---|---|---|---|
+| 2026-12-02 | [Claude for Apple Watch](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/) | You can now use Claude directly from your Apple Watch on all plans! Here is how it works. | app (free) |
 | 2026-12-02 | [Google Search AI Agent](https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/) | Google Search is becoming an autonomous AI agent that buys groceries and makes calls. | app (free) |
 | 2026-12-01 | [Imagine](https://huggingface.co/spaces/cfahlgren1/imagine) | Imagine: Generate AI images in your browser in 0.5 seconds. No servers, no install, just pure speed. Ready to run AI on your own GPU? | Hugging Face (free) |
 | 2026-12-01 | [OpenGame](https://github.com/nexu-io/opengame) | OpenGame turns local AI agents into a full 3D game studio with 25 templates. What game will you build first? | GitHub (free) |
