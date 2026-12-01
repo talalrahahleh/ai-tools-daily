@@ -4,6 +4,7 @@ Every tool featured in our shorts, newest first. Follow for one useful AI tool a
 
 | Date | Tool | What it does | Where |
 |---|---|---|---|
+| 2026-12-02 | [Google Search AI Agent](https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/) | Google Search is becoming an autonomous AI agent that buys groceries and makes calls. | app (free) |
 | 2026-12-01 | [Imagine](https://huggingface.co/spaces/cfahlgren1/imagine) | Imagine: Generate AI images in your browser in 0.5 seconds. No servers, no install, just pure speed. Ready to run AI on your own GPU? | Hugging Face (free) |
 | 2026-12-01 | [OpenGame](https://github.com/nexu-io/opengame) | OpenGame turns local AI agents into a full 3D game studio with 25 templates. What game will you build first? | GitHub (free) |
 | 2026-12-01 | [Granite Docling V2 Playground](https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground) | Granite Docling V2 converts PDFs to clean Markdown in seconds. Ready to stop manually typing data from messy scans? | Hugging Face (free) |
